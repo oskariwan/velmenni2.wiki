@@ -1,4 +1,5 @@
-youtube hlekk:[hér](https://youtu.be/YMc-E5UanH4)
+verkefni2a:[yt link](https://youtu.be/YMc-E5UanH4)
+verkefni2b:[yt link](https://youtu.be/221FTqY2FpU)
 
 ``` c
 
